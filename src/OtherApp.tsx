@@ -9,7 +9,7 @@ const OtherApp: React.FC = () => {
         
         {/* Link ではなく <a> タグを使い、Hub の URL を直接指定する */}
         <a
-          href="http://localhost:5173"
+          href="http://app.voca-nical.com"
           className="inline-block px-6 py-3 bg-yellow-600 text-white rounded-xl hover:bg-yellow-700 transition-colors"
         >
           Hub に戻る
